@@ -1,0 +1,2 @@
+# Seamless-data-transmission-through-Hybrid-LIFI-Wi-Fi-Communication
+This project creates a hybrid LiFi/WiFi network for seamless connectivity. It leverages LiFi's ultra-high speeds for stationary tasks and WiFi's broad coverage for mobility. A smart controller manages an automatic handover, switching between LiFi /WiFi based on signal strength, eliminating connection drops and ensuring a continuous user experience.
